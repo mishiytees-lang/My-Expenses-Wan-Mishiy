@@ -1,0 +1,21 @@
+BELANJA SAYA — Pakej aplikasi PWA (versi dibaiki)
+
+KANDUNGAN
+- index.html: aplikasi
+- manifest.webmanifest: tetapan pemasangan PWA
+- sw.js: cache untuk penggunaan luar talian selepas dimuatkan
+- icon.svg: ikon aplikasi
+
+CARA GUNA
+1. Untuk ujian pantas, buka index.html dalam pelayar moden.
+2. Untuk pemasangan sebagai PWA pada iPhone, fail perlu diterbitkan pada alamat HTTPS.
+3. Buka alamat HTTPS itu menggunakan Safari > Share > Add to Home Screen.
+4. Data disimpan dalam storan pelayar/peranti. Gunakan menu Laporan > Muat turun sandaran secara berkala.
+5. Untuk pulihkan, pilih Laporan > Pulihkan sandaran dan pilih fail JSON sandaran.
+
+NOTA
+- Versi ini membetulkan pengiraan tarikh tempatan Malaysia supaya tarikh transaksi dan carta mingguan tidak tersasar sehari.
+- Aplikasi ini berfungsi secara setempat; tiada akaun pengguna atau penyegerakan awan.
+- Sandaran JSON mengandungi data transaksi dan gambar resit yang disimpan.
+- CSV untuk rekod transaksi; cetak/PDF menggunakan fungsi cetak pelayar.
+- Semak ketepatan data yang dimasukkan. Aplikasi ini bukan perisian perakaunan beraudit.
